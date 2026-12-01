@@ -27,13 +27,13 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 |---|---|---|---|---|---|
 | **Combo factor (swing)**<br><sub>Momentum + 52-week high + low volatility, top 20 stocks, har 20 din rebalance</sub> | 29 Oct 2026 | ₹10,98,152 | 🟢 +₹98,152 (+9.82%) | +7.50% | -₹11,476 (01 Dec) |
 | **ML v3 (swing)**<br><sub>LightGBM ensemble, top 20 stocks, har 20 din rebalance</sub> | 30 Oct 2026 | ₹10,74,216 | 🟢 +₹74,216 (+7.42%) | +8.13% | -₹6,986 (01 Dec) |
-| **ML v7 (swing)**<br><sub>ML + sector/macro features, top 20 stocks, risk rules</sub> | 30 Oct 2026 | ₹10,77,491 | 🟢 +₹77,491 (+7.75%) | +7.95% | +₹24,973 (30 Nov) |
-| **Iron condor (Nifty)**<br><sub>Nifty weekly options, far wings, stop loss 2x</sub> | 02 Nov 2026 | ₹3,01,822 | 🟢 +₹1,822 (+0.61%) | — | -₹420 (30 Nov) |
+| **ML v7 (swing)**<br><sub>ML + sector/macro features, top 20 stocks, risk rules</sub> | 30 Oct 2026 | ₹10,69,275 | 🟢 +₹69,275 (+6.93%) | +7.74% | -₹8,216 (01 Dec) |
+| **Iron condor (Nifty)**<br><sub>Nifty weekly options, far wings, stop loss 2x</sub> | 02 Nov 2026 | ₹3,04,383 | 🟢 +₹4,383 (+1.46%) | — | +₹2,561 (01 Dec) |
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹1,93,468 | 🔴 -₹6,532 (-3.27%) | — | -₹5,676 (23 Nov) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
 | **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹61,913 | 🟢 +₹11,913 (+23.83%) | — | -₹1,917 (01 Dec) |
 
-**Sab models milakar, shuru se: +₹2,53,887**
+**Sab models milakar, shuru se: +₹2,48,232**
 
 <sub>Data: 01 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
