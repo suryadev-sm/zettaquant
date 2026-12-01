@@ -31,9 +31,9 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 | **Iron condor (Nifty)**<br><sub>Nifty weekly options, far wings, stop loss 2x</sub> | 02 Nov 2026 | ₹3,01,822 | 🟢 +₹1,822 (+0.61%) | — | -₹420 (30 Nov) |
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹1,93,468 | 🔴 -₹6,532 (-3.27%) | — | -₹5,676 (23 Nov) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
-| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹64,067 | 🟢 +₹14,067 (+28.13%) | — | +₹237 (01 Dec) |
+| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹61,913 | 🟢 +₹11,913 (+23.83%) | — | -₹1,917 (01 Dec) |
 
-**Sab models milakar, shuru se: +₹2,74,503**
+**Sab models milakar, shuru se: +₹2,72,349**
 
 <sub>Data: 01 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
