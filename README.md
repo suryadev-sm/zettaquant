@@ -31,11 +31,11 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 | **Iron condor (Nifty)**<br><sub>Nifty weekly options, far wings, stop loss 2x</sub> | 02 Nov 2026 | ₹3,04,383 | 🟢 +₹4,383 (+1.46%) | — | +₹0 (04 Dec) |
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹2,01,517 | 🟢 +₹1,517 (+0.76%) | — | +₹322 (04 Dec) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
-| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹47,528 | 🔴 -₹2,472 (-4.94%) | — | -₹8,640 (04 Dec) |
+| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹46,046 | 🔴 -₹3,954 (-7.91%) | — | -₹1,483 (07 Dec) |
 
-**Sab models milakar, shuru se: +₹2,46,157**
+**Sab models milakar, shuru se: +₹2,44,674**
 
-<sub>Data: 04 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
+<sub>Data: 07 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
 
 **Benchmark** ka matlab hai unhi stocks mein barabar paisa lagakar baithe rehna. Model tabhi kaam ka hai jab wo cost ke baad benchmark ko hara sake.
