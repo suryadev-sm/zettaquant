@@ -32,11 +32,11 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹2,01,511 | 🟢 +₹1,511 (+0.76%) | — | +₹1,163 (10 Dec) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
 | **Challenger c20261206**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 08 Dec 2026 | ₹1,97,620 | 🔴 -₹2,380 (-1.19%) | — | +₹1,910 (10 Dec) |
-| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹24,691 | 🔴 -₹25,309 (-50.62%) | — | +₹1,810 (10 Dec) |
+| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹28,732 | 🔴 -₹21,268 (-42.54%) | — | +₹4,041 (11 Dec) |
 
-**Sab models milakar, shuru se: +₹2,51,307**
+**Sab models milakar, shuru se: +₹2,55,348**
 
-<sub>Data: 10 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
+<sub>Data: 11 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
 
 **Benchmark** ka matlab hai unhi stocks mein barabar paisa lagakar baithe rehna. Model tabhi kaam ka hai jab wo cost ke baad benchmark ko hara sake.
