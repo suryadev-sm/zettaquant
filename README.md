@@ -25,16 +25,16 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 <!--RESULTS-->
 | Model | Shuru | Value | Shuru se P&L | Benchmark | Aakhri din |
 |---|---|---|---|---|---|
-| **Combo factor (swing)**<br><sub>Momentum + 52-week high + low volatility, top 20 stocks, har 20 din rebalance</sub> | 29 Oct 2026 | ₹11,18,213 | 🟢 +₹1,18,213 (+11.82%) | +7.03% | +₹3,754 (11 Dec) |
-| **ML v3 (swing)**<br><sub>LightGBM ensemble, top 20 stocks, har 20 din rebalance</sub> | 30 Oct 2026 | ₹10,86,200 | 🟢 +₹86,200 (+8.62%) | +7.65% | +₹3,615 (11 Dec) |
+| **Combo factor (swing)**<br><sub>Momentum + 52-week high + low volatility, top 20 stocks, har 20 din rebalance</sub> | 29 Oct 2026 | ₹11,22,558 | 🟢 +₹1,22,558 (+12.26%) | +6.53% | +₹4,345 (14 Dec) |
+| **ML v3 (swing)**<br><sub>LightGBM ensemble, top 20 stocks, har 20 din rebalance</sub> | 30 Oct 2026 | ₹10,80,075 | 🟢 +₹80,075 (+8.01%) | +7.15% | -₹6,125 (14 Dec) |
 | **ML v7 (swing)**<br><sub>ML + sector/macro features, top 20 stocks, risk rules</sub> | 30 Oct 2026 | ₹10,80,970 | 🟢 +₹80,970 (+8.10%) | +7.27% | +₹3,907 (11 Dec) |
 | **Iron condor (Nifty)**<br><sub>Nifty weekly options, far wings, stop loss 2x</sub> | 02 Nov 2026 | ₹3,06,553 | 🟢 +₹6,553 (+2.18%) | — | +₹0 (11 Dec) |
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹1,95,117 | 🔴 -₹4,883 (-2.44%) | — | -₹4,367 (14 Dec) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
-| **Challenger c20261206**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 08 Dec 2026 | ₹1,98,273 | 🔴 -₹1,727 (-0.86%) | — | +₹653 (11 Dec) |
+| **Challenger c20261206**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 08 Dec 2026 | ₹1,99,542 | 🔴 -₹458 (-0.23%) | — | +₹1,269 (14 Dec) |
 | **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹23,131 | 🔴 -₹26,869 (-53.74%) | — | -₹2,779 (14 Dec) |
 
-**Sab models milakar, shuru se: +₹2,55,282**
+**Sab models milakar, shuru se: +₹2,54,771**
 
 <sub>Data: 14 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
