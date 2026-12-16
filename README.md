@@ -32,9 +32,9 @@ Ye table har raat hamare server se **apne aap update** hota hai. Har trade ki po
 | **Intraday v2**<br><sub>9:30 entry, 3:00 PM exit, 2 long + 2 short stocks</sub> | 11 Nov 2026 | ₹1,97,153 | 🔴 -₹2,847 (-1.42%) | — | +₹2,036 (15 Dec) |
 | **Challenger c20261112**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 12 Nov 2026 | ₹1,96,824 | 🔴 -₹3,176 (-1.59%) | — | -₹1,823 (23 Nov) |
 | **Challenger c20261206**<br><sub>Intraday v2 jaisa, har mahine retrain</sub> | 08 Dec 2026 | ₹2,02,084 | 🟢 +₹2,084 (+1.04%) | — | +₹2,542 (15 Dec) |
-| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹25,976 | 🔴 -₹24,024 (-48.05%) | — | +₹2,844 (16 Dec) |
+| **Nifty Agent (options)**<br><sub>Nifty/BankNifty option buying, kai arms, AI news filter</sub> | 30 Oct 2026 | ₹24,736 | 🔴 -₹25,264 (-50.53%) | — | +₹1,605 (16 Dec) |
 
-**Sab models milakar, shuru se: +₹2,80,351**
+**Sab models milakar, shuru se: +₹2,79,112**
 
 <sub>Data: 16 Dec 2026 tak · Paper trading, asli paisa nahi</sub>
 <!--/RESULTS-->
